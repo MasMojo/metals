@@ -2924,6 +2924,13 @@
       "source_id": "PCOPPUSDM"
     },
     {
+      "t": "2026-10-01T00:00:00Z",
+      "price": 6.580706,
+      "grain": "monthly",
+      "source": "FRED PCOPPUSDM",
+      "source_id": "PCOPPUSDM"
+    },
+    {
       "t": "2026-11-18T00:00:00Z",
       "price": 5.741497,
       "grain": "daily",
@@ -2976,18 +2983,24 @@
       "price": 5.489299,
       "grain": "daily",
       "source": "Gold API"
+    },
+    {
+      "t": "2026-12-01T00:00:00Z",
+      "price": 5.585461,
+      "grain": "daily",
+      "source": "Gold API"
     }
   ],
-  "updated": "2026-11-30T11:10:57-0600",
+  "updated": "2026-12-01T12:02:36-0600",
   "source": "FRED PCOPPUSDM (monthly global) and Gold API (daily snapshots)",
   "source_url": "https://fred.stlouisfed.org/series/PCOPPUSDM",
   "conversion": "USD per metric ton / 2204.6226218 = USD per avoirdupois pound",
   "attribution": "Monthly copper: FRED PCOPPUSDM (IMF global price, USD per metric ton) converted to USD per pound. Daily last prices: Gold API. These are different series \u2014 the monthly average is not a daily close and is not used for day change.",
-  "frequency_note": "Points tagged grain=monthly are first-of-month IMF global averages (latest in this file: September 2026, 14473.05590909091 USD/mt \u2248 6.5649 USD/lb). Points tagged grain=daily are Gold API last-price snapshots. Day-over-day change uses consecutive daily snapshots only.",
+  "frequency_note": "Points tagged grain=monthly are first-of-month IMF global averages (latest in this file: October 2026, 14507.9736363636 USD/mt \u2248 6.5807 USD/lb). Points tagged grain=daily are Gold API last-price snapshots. Day-over-day change uses consecutive daily snapshots only.",
   "latest_monthly": {
-    "t": "2026-09-01",
-    "usd_per_mt": 14473.05590909091,
-    "usd_per_lb": 6.564868,
-    "label": "September 2026"
+    "t": "2026-10-01",
+    "usd_per_mt": 14507.9736363636,
+    "usd_per_lb": 6.580706,
+    "label": "October 2026"
   }
 }
