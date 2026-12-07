@@ -1,15 +1,15 @@
 {
-  "run_date": "2026-12-04",
-  "fetched_at_ct": "2026-12-04 11:10:28 CT",
+  "run_date": "2026-12-07",
+  "fetched_at_ct": "2026-12-07 11:10:01 CT",
   "timezone": "America/Chicago",
   "live": {
     "xau": {
       "status": "ok",
       "symbol": "XAU",
       "name": "Gold",
-      "price": 3766.26001,
+      "price": 3761.179932,
       "currency": "USD",
-      "updatedAt": "2026-12-04T17:10:15Z",
+      "updatedAt": "2026-12-07T17:09:50Z",
       "unit": "USD per troy ounce",
       "source": "Gold API",
       "source_url": "https://gold-api.com"
@@ -18,9 +18,9 @@
       "status": "ok",
       "symbol": "XAG",
       "name": "Silver",
-      "price": 46.217999,
+      "price": 44.874001,
       "currency": "USD",
-      "updatedAt": "2026-12-04T17:10:14Z",
+      "updatedAt": "2026-12-07T17:09:50Z",
       "unit": "USD per troy ounce",
       "source": "Gold API",
       "source_url": "https://gold-api.com"
@@ -29,9 +29,9 @@
       "status": "ok",
       "symbol": "XPT",
       "name": "Platinum",
-      "price": 1370.900024,
+      "price": 1366.319946,
       "currency": "USD",
-      "updatedAt": "2026-12-04T17:10:18Z",
+      "updatedAt": "2026-12-07T17:09:53Z",
       "unit": "USD per troy ounce",
       "source": "Gold API",
       "source_url": "https://gold-api.com"
@@ -40,9 +40,9 @@
       "status": "ok",
       "symbol": "XPD",
       "name": "Palladium",
-      "price": 969.25,
+      "price": 953.25,
       "currency": "USD",
-      "updatedAt": "2026-12-04T17:10:17Z",
+      "updatedAt": "2026-12-07T17:09:52Z",
       "unit": "USD per troy ounce",
       "source": "Gold API",
       "source_url": "https://gold-api.com"
@@ -51,9 +51,9 @@
       "status": "ok",
       "symbol": "HG",
       "name": "Copper",
-      "price": 5.56006,
+      "price": 5.455809,
       "currency": "USD",
-      "updatedAt": "2026-12-04T17:10:17Z",
+      "updatedAt": "2026-12-07T17:09:53Z",
       "unit": "USD per pound",
       "source": "Gold API",
       "source_url": "https://gold-api.com"
@@ -62,9 +62,9 @@
       "status": "ok",
       "symbol": "BTC",
       "name": "Bitcoin",
-      "price": 50617.761719,
+      "price": 47406.558594,
       "currency": "USD",
-      "updatedAt": "2026-12-04T17:10:15Z",
+      "updatedAt": "2026-12-07T17:09:51Z",
       "unit": "USD per bitcoin",
       "source": "Gold API",
       "source_url": "https://gold-api.com"
@@ -73,9 +73,9 @@
       "status": "ok",
       "symbol": "ETH",
       "name": "Ethereum",
-      "price": 1544.819946,
+      "price": 1445.589966,
       "currency": "USD",
-      "updatedAt": "2026-12-04T17:10:16Z",
+      "updatedAt": "2026-12-07T17:09:51Z",
       "unit": "USD per ether",
       "source": "Gold API",
       "source_url": "https://gold-api.com"
@@ -85,7 +85,7 @@
     "source": "Standard Bullion",
     "url": "https://standardbullion.com",
     "unit": "USD per troy ounce",
-    "updated": "2026-12-04T17:10:29.591Z",
+    "updated": "2026-12-07T17:10:05.538Z",
     "attribution": "Data by Standard Bullion \u2014 https://standardbullion.com",
     "disclaimer": "Indicative live dealer prices, updated continuously during market hours. Ask = price to buy; Bid = price to sell to us.",
     "metals": [
@@ -93,80 +93,80 @@
         "symbol": "XAU",
         "name": "Gold",
         "page": "https://standardbullion.com/spot-gold-price",
-        "ask": 3773.24,
-        "bid": 3763.88,
-        "open": 3734.135,
+        "ask": 3769.53,
+        "bid": 3760.03,
+        "open": 3791.36,
         "changeToday": {
-          "amount": 39.1,
-          "percent": 1.05
+          "amount": -21.83,
+          "percent": -0.58
         },
         "changes": {
-          "1w": 2.73,
-          "1m": -7.95,
-          "1y": -10.09
+          "1w": 4.37,
+          "1m": -7.62,
+          "1y": -10.35
         }
       },
       {
         "symbol": "XAG",
         "name": "Silver",
         "page": "https://standardbullion.com/spot-silver-price",
-        "ask": 46.339,
-        "bid": 46.138,
-        "open": 45.9826,
+        "ask": 45.073,
+        "bid": 44.9385,
+        "open": 46.4085,
         "changeToday": {
-          "amount": 0.36,
-          "percent": 0.78
+          "amount": -1.34,
+          "percent": -2.88
         },
         "changes": {
-          "1w": 5.45,
-          "1m": -10.68,
-          "1y": -18.69
+          "1w": 4.3,
+          "1m": -13.54,
+          "1y": -22.55
         }
       },
       {
         "symbol": "XPT",
         "name": "Platinum",
         "page": "https://standardbullion.com/spot-platinum-price",
-        "ask": 1377.55,
-        "bid": 1361.3,
-        "open": 1361.905,
+        "ask": 1369.32,
+        "bid": 1355.06,
+        "open": 1374.525,
         "changeToday": {
-          "amount": 15.64,
-          "percent": 1.15
+          "amount": -5.21,
+          "percent": -0.38
         },
         "changes": {
-          "1w": 2.64,
-          "1m": -10.01,
-          "1y": -16.54
+          "1w": 4.47,
+          "1m": -11.73,
+          "1y": -17.29
         }
       },
       {
         "symbol": "XPD",
         "name": "Palladium",
         "page": "https://standardbullion.com/spot-palladium-price",
-        "ask": 985.49,
-        "bid": 971.55,
-        "open": 955.5,
+        "ask": 962.4,
+        "bid": 949.7,
+        "open": 969.625,
         "changeToday": {
-          "amount": 29.99,
-          "percent": 3.14
+          "amount": -7.23,
+          "percent": -0.75
         },
         "changes": {
-          "1w": 8.44,
-          "1m": -5.57,
-          "1y": -32.68
+          "1w": 5.2,
+          "1m": -7.37,
+          "1y": -34.74
         }
       }
     ]
   },
   "coingecko": {
     "bitcoin": {
-      "usd": 50430,
-      "usd_24h_change": -6.455953335295131
+      "usd": 47494,
+      "usd_24h_change": 1.543366848645325
     },
     "ethereum": {
-      "usd": 1546.44,
-      "usd_24h_change": -3.962780580248422
+      "usd": 1451.5,
+      "usd_24h_change": -0.016899427175039186
     }
   }
 }
