@@ -8,11 +8,11 @@
   "source_id": "CPIAUCSL",
   "source_url": "https://fred.stlouisfed.org/series/CPIAUCSL",
   "attribution": "CPI-U All Items, seasonally adjusted (FRED CPIAUCSL, source: U.S. BLS). Monthly series; the latest observation typically lags by several weeks (BLS usually publishes mid-following month).",
-  "lag_note": "Monthly CPI. Latest observation in this file is October 2026 (337.476). November 2026 and later months appear after BLS/FRED publish them. Later daily asset prices reuse the latest available CPI until a new month arrives.",
+  "lag_note": "Monthly CPI. Latest observation in this file is November 2026 (337.196). November 2026 and later months appear after BLS/FRED publish them. Later daily asset prices reuse the latest available CPI until a new month arrives.",
   "latest": {
-    "t": "2026-10-01",
-    "value": 337.476,
-    "label": "October 2026"
+    "t": "2026-11-01",
+    "value": 337.196,
+    "label": "November 2026"
   },
   "points": [
     {
@@ -5756,7 +5756,13 @@
       "price": 337.476,
       "grain": "monthly",
       "source": "FRED CPIAUCSL"
+    },
+    {
+      "t": "2026-11-01T00:00:00Z",
+      "price": 337.196,
+      "grain": "monthly",
+      "source": "FRED CPIAUCSL"
     }
   ],
-  "updated": "2026-12-09T11:38:19-0600"
+  "updated": "2026-12-10T11:42:33-0600"
 }
