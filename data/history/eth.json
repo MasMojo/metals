@@ -1557,9 +1557,15 @@
       "price": 1469.699951,
       "grain": "daily",
       "source": "Gold API"
+    },
+    {
+      "t": "2026-12-11T00:00:00Z",
+      "price": 1439.640015,
+      "grain": "daily",
+      "source": "Gold API"
     }
   ],
-  "updated": "2026-12-10T11:42:33-0600",
+  "updated": "2026-12-11T11:39:02-0600",
   "source": "CoinGecko",
   "source_url": "https://www.coingecko.com",
   "attribution": "Recent history: CoinGecko (public API, last 365 days)."
