@@ -3037,9 +3037,15 @@
       "price": 5.44704,
       "grain": "daily",
       "source": "Gold API"
+    },
+    {
+      "t": "2026-12-14T00:00:00Z",
+      "price": 5.322,
+      "grain": "daily",
+      "source": "Gold API"
     }
   ],
-  "updated": "2026-12-11T11:39:02-0600",
+  "updated": "2026-12-14T11:44:18-0600",
   "source": "FRED PCOPPUSDM (monthly global) and Gold API (daily snapshots)",
   "source_url": "https://fred.stlouisfed.org/series/PCOPPUSDM",
   "conversion": "USD per metric ton / 2204.6226218 = USD per avoirdupois pound",
