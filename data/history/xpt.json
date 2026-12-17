@@ -6501,10 +6501,16 @@
       "price": 1276.01001,
       "grain": "daily",
       "source": "Gold API"
+    },
+    {
+      "t": "2026-12-17T00:00:00Z",
+      "price": 1321.719971,
+      "grain": "daily",
+      "source": "Gold API"
     }
   ],
   "source": "Standard Bullion",
   "attribution": "Data by Standard Bullion \u2014 https://standardbullion.com",
   "source_url": "https://standardbullion.com",
-  "updated": "2026-12-16T10:47:29-0600"
+  "updated": "2026-12-17T10:49:05-0600"
 }
